@@ -1,0 +1,5 @@
+event_time,level,message,source
+2026-04-01T09:00:00,INFO,Application started,system
+2026-04-01T09:10:22,WARN,Memory usage high,monitor
+2026-04-01T09:15:45,ERROR,Database connection failed,backend
+2026-04-02T10:05:12,ERROR,File not found,batch
